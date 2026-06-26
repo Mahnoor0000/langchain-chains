@@ -1,0 +1,45 @@
+# Virtual environment
+
+venv/
+.venv/
+env/
+
+# Environment variables / API keys
+
+.env
+.env.local
+*.env
+
+# Python cache files
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# VS Code settings
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Jupyter notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Logs
+
+*.log
+
+# LangChain / local cache
+
+.langchain/
+.cache/
+
+# Build files
+
+build/
+dist/
+*.egg-info/
